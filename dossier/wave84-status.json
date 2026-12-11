@@ -1,0 +1,9 @@
+{
+  "job": "DEV-GROWTH",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:fetal:human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Five physically scaled teaching stages at CS23, GA14, GA22, GA30 and GA40, with cranial, thoracic, abdominal and pelvic contours and bilateral limb station geometry. Separate exact native comparison planes, retained occupied tissues and three independently encased GA22 fluid representatives.",
+  "openScope": "Synthetic prenatal teaching morphology and modeled posture. Qualified clinical review, clinical/biometric use, image-reader validation and visitor-runtime acceptance remain pending. Independent fetal pelvimetry describes covariate-adjusted group contrasts. Individual sex estimation, adult pelvic categories and donor-specific growth predictions remain outside scope.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2"
+}

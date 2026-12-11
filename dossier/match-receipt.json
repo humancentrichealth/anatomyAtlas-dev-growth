@@ -1,0 +1,1915 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2",
+  "handoff_bytes": 58624,
+  "handoff_sha256": "91642f0c9c2055d8c6f9d65dea68a9d09dbba7bd87e76f708b958718a3901088",
+  "checked_at": "2026-11-30T09:46:40.662204+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.10d",
+      "bytes": 1793344,
+      "sha256": "5c3e84901e39d2fdcb17eba644dce939bbe02c7babfc38fe4c1b6d33c04a548a",
+      "claimed": "5c3e84901e39d2fdcb17eba644dce939bbe02c7babfc38fe4c1b6d33c04a548a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.sdfb",
+      "bytes": 328384,
+      "sha256": "e27d3f17d717ce0d54ad505889c306434c8877d58fd2dacf44e96c6daedacf0f",
+      "claimed": "e27d3f17d717ce0d54ad505889c306434c8877d58fd2dacf44e96c6daedacf0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.hmc",
+      "bytes": 51973465,
+      "sha256": "b9ec8eaf468e90866e34978d76cc9be74bcfa24ad5b4564046290987901b8d07",
+      "claimed": "b9ec8eaf468e90866e34978d76cc9be74bcfa24ad5b4564046290987901b8d07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\element.q42",
+      "bytes": 25422,
+      "sha256": "a774ebb519bb9375958e8631f2b7b88e05a7a254eca8815574d5a2673cbf675b",
+      "claimed": "a774ebb519bb9375958e8631f2b7b88e05a7a254eca8815574d5a2673cbf675b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.q42",
+      "bytes": 25422,
+      "sha256": "da9ddbc91e7168d3717bbee2aab5a11d53515001cddbaf9d07990a1749e90b19",
+      "claimed": "da9ddbc91e7168d3717bbee2aab5a11d53515001cddbaf9d07990a1749e90b19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 371240,
+      "sha256": "40e46f923baf9cb42aee10ae053ff7142e45ba4f2a3ca302ea9ad61ceae48670",
+      "claimed": "40e46f923baf9cb42aee10ae053ff7142e45ba4f2a3ca302ea9ad61ceae48670"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 266883,
+      "sha256": "868f53e9a552a5ec19a8d6aade74f62237795250e313e16d8f82cfddaa48e63c",
+      "claimed": "868f53e9a552a5ec19a8d6aade74f62237795250e313e16d8f82cfddaa48e63c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 437157,
+      "sha256": "909ed2f39f87481e9f7f37e4e3508dd7c6fa5a3b98992f2efacfa0de33965586",
+      "claimed": "909ed2f39f87481e9f7f37e4e3508dd7c6fa5a3b98992f2efacfa0de33965586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.hmc",
+      "bytes": 51973465,
+      "sha256": "b9ec8eaf468e90866e34978d76cc9be74bcfa24ad5b4564046290987901b8d07",
+      "claimed": "b9ec8eaf468e90866e34978d76cc9be74bcfa24ad5b4564046290987901b8d07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\geometry-review.json",
+      "bytes": 4100,
+      "sha256": "ac739f80405f623a7aee672a45c0141ff2f370da21f045df3cb2d8d28e82d396",
+      "claimed": "ac739f80405f623a7aee672a45c0141ff2f370da21f045df3cb2d8d28e82d396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\cut-proof.json",
+      "bytes": 69368,
+      "sha256": "31e7094efbe573931fbed4a7e313dcdcf767f7909f4054b10061f06f2d2a7cc1",
+      "claimed": "31e7094efbe573931fbed4a7e313dcdcf767f7909f4054b10061f06f2d2a7cc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\semantic-readback.json",
+      "bytes": 12695,
+      "sha256": "b152bcbc21e7d85dca726e7017e458e9292cc72024a0830f27477e43466b7787",
+      "claimed": "b152bcbc21e7d85dca726e7017e458e9292cc72024a0830f27477e43466b7787"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\physical-allometry.json",
+      "bytes": 353093,
+      "sha256": "76e4b98c54ebfdccdcf38b11b23943d422d4c2fdfca579ce24560316b19cdd81",
+      "claimed": "76e4b98c54ebfdccdcf38b11b23943d422d4c2fdfca579ce24560316b19cdd81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\ratio-predicate-map.json",
+      "bytes": 7976,
+      "sha256": "4c8455f2681951931a29088fb259e399188c52d3680e5c80a4402778627e269d",
+      "claimed": "4c8455f2681951931a29088fb259e399188c52d3680e5c80a4402778627e269d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\continuous-allometric-channels.json",
+      "bytes": 41271,
+      "sha256": "8a7dc4321a8e11831ce1331f754ccf768ba93e1d7044ec068d8242a2d6203dd3",
+      "claimed": "8a7dc4321a8e11831ce1331f754ccf768ba93e1d7044ec068d8242a2d6203dd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\retained-wave81-regional.json",
+      "bytes": 9490,
+      "sha256": "b0afe49f647883831e4d5424adc6f8ee4a1babfeb206d48bb9d027d02945a171",
+      "claimed": "b0afe49f647883831e4d5424adc6f8ee4a1babfeb206d48bb9d027d02945a171"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\native-model-validation.json",
+      "bytes": 8790,
+      "sha256": "0d4d0d251a9cc680a88f65eafd7d9ffc4b308fee7994ac8aa6165d104e312d88",
+      "claimed": "0d4d0d251a9cc680a88f65eafd7d9ffc4b308fee7994ac8aa6165d104e312d88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\native-shapemap-controls.json",
+      "bytes": 3815,
+      "sha256": "588a7fa90fe4008688dc26c3b59f6e391495c835c5e85f2f52f99f01331dfef1",
+      "claimed": "588a7fa90fe4008688dc26c3b59f6e391495c835c5e85f2f52f99f01331dfef1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\native-output-verification.log",
+      "bytes": 4630,
+      "sha256": "9bba8abf9334a3dd0973bcf07875d4cf3bd52a2aaf4bbf35f07fe4ed269ecf02",
+      "claimed": "9bba8abf9334a3dd0973bcf07875d4cf3bd52a2aaf4bbf35f07fe4ed269ecf02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\native-strict.log",
+      "bytes": 483,
+      "sha256": "1a5d23f59d38216012081b58a94cf3e7330e3148768a0a189751002e4dcdc524",
+      "claimed": "1a5d23f59d38216012081b58a94cf3e7330e3148768a0a189751002e4dcdc524"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 3844,
+      "sha256": "f555fd92cf9866c78fcfddf85444cbbf1b0eb6b953f037fd490065619c364334",
+      "claimed": "f555fd92cf9866c78fcfddf85444cbbf1b0eb6b953f037fd490065619c364334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\selection.json",
+      "bytes": 8758,
+      "sha256": "fe2966d8413c53c75c642c48656eaf1e9347150c95aa72a27b56d42151b3c529",
+      "claimed": "fe2966d8413c53c75c642c48656eaf1e9347150c95aa72a27b56d42151b3c529"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\source.vibe",
+      "bytes": 9585,
+      "sha256": "24cb7f7d5f2ed52b4753f16cd90225749795bb6647c284a13580417386492257",
+      "claimed": "24cb7f7d5f2ed52b4753f16cd90225749795bb6647c284a13580417386492257"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\element.q42",
+      "bytes": 25422,
+      "sha256": "a774ebb519bb9375958e8631f2b7b88e05a7a254eca8815574d5a2673cbf675b",
+      "claimed": "a774ebb519bb9375958e8631f2b7b88e05a7a254eca8815574d5a2673cbf675b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.q42",
+      "bytes": 25422,
+      "sha256": "da9ddbc91e7168d3717bbee2aab5a11d53515001cddbaf9d07990a1749e90b19",
+      "claimed": "da9ddbc91e7168d3717bbee2aab5a11d53515001cddbaf9d07990a1749e90b19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\abdomen.vibe",
+      "bytes": 2054623,
+      "sha256": "11b70ab08e908aae57aa721c3416af7cafb3676f1a0aa90daee803335b4605a3",
+      "claimed": "11b70ab08e908aae57aa721c3416af7cafb3676f1a0aa90daee803335b4605a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\author.py",
+      "bytes": 16651,
+      "sha256": "f7b8c316c7f9c125dc78d7e8a39b0f79e26eb451275ceee2c6927c9d321e049c",
+      "claimed": "f7b8c316c7f9c125dc78d7e8a39b0f79e26eb451275ceee2c6927c9d321e049c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\channels.py",
+      "bytes": 4085,
+      "sha256": "4ea331d117b3bb4e9a499baa5f7fd19edc8cc0ecb1ca1e1ab7eee6e3ab81b80d",
+      "claimed": "4ea331d117b3bb4e9a499baa5f7fd19edc8cc0ecb1ca1e1ab7eee6e3ab81b80d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\cranial.vibe",
+      "bytes": 56997,
+      "sha256": "8750f0b70a7db3f86cc54cea3c9b9a1e714c2c6730abb21ace9a8fa040ff56a9",
+      "claimed": "8750f0b70a7db3f86cc54cea3c9b9a1e714c2c6730abb21ace9a8fa040ff56a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\head.vibe",
+      "bytes": 2079346,
+      "sha256": "057332dd10ffd00383920ae677a996b453ea71b3e312675c1d4440a9c8fa658c",
+      "claimed": "057332dd10ffd00383920ae677a996b453ea71b3e312675c1d4440a9c8fa658c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\native-growth-channels.vibe",
+      "bytes": 151461,
+      "sha256": "f83b35ba6f103a24021d03efde09a3a95969a03645262b4910477c6adac31195",
+      "claimed": "f83b35ba6f103a24021d03efde09a3a95969a03645262b4910477c6adac31195"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\native_shapes.py",
+      "bytes": 3453,
+      "sha256": "52aa4664f6ae155678a62e7c2b7cc548cb485559d915a49ab0c4369bf479e2a7",
+      "claimed": "52aa4664f6ae155678a62e7c2b7cc548cb485559d915a49ab0c4369bf479e2a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\primary.vibe",
+      "bytes": 2061817,
+      "sha256": "2cf71d1b8a928019ff6101c9da52427c83e6d8a9ce89eaefef4604a13bc31cc2",
+      "claimed": "2cf71d1b8a928019ff6101c9da52427c83e6d8a9ce89eaefef4604a13bc31cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\proof.py",
+      "bytes": 13347,
+      "sha256": "ea83c0b8823e8e1c1f5e01858665b6faec3e25273edcae8abb82caae57651f50",
+      "claimed": "ea83c0b8823e8e1c1f5e01858665b6faec3e25273edcae8abb82caae57651f50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\release.py",
+      "bytes": 9992,
+      "sha256": "dc94fefbb122e132cf77f61e86947d45ade869564932c9b9574df9a4f8d52259",
+      "claimed": "dc94fefbb122e132cf77f61e86947d45ade869564932c9b9574df9a4f8d52259"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\sagittal.vibe",
+      "bytes": 2031640,
+      "sha256": "39205087976da5e3a516a7d1451d4af32375f8c095e323bf0ac6d6b7935cfaab",
+      "claimed": "39205087976da5e3a516a7d1451d4af32375f8c095e323bf0ac6d6b7935cfaab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\screen.py",
+      "bytes": 722,
+      "sha256": "3f9414bd5016a3217f732f032d223b4dedc8574202d790dfcc63120b6c91327c",
+      "claimed": "3f9414bd5016a3217f732f032d223b4dedc8574202d790dfcc63120b6c91327c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\screen_native_surface.mjs",
+      "bytes": 2621,
+      "sha256": "a5902637bdb5427108aea9b127c8eeebb504d889a4f5a0b46c5bc77bba6c88b2",
+      "claimed": "a5902637bdb5427108aea9b127c8eeebb504d889a4f5a0b46c5bc77bba6c88b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 12923,
+      "sha256": "5ea4a7f7607440bad833b7448c042f7929fb6612515c09aa3a0e308e06ca73db",
+      "claimed": "5ea4a7f7607440bad833b7448c042f7929fb6612515c09aa3a0e308e06ca73db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\thoracic.vibe",
+      "bytes": 54662,
+      "sha256": "60ba8caf2ec424eac1fb5b7d71e2ffbdf782541d89d96045f8d3e2ce08c4abf3",
+      "claimed": "60ba8caf2ec424eac1fb5b7d71e2ffbdf782541d89d96045f8d3e2ce08c4abf3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\thorax.vibe",
+      "bytes": 2070446,
+      "sha256": "897bbe7d1cee3ad73e2199a65ce46e1be9c82b948c319440e74b1d7454e50cca",
+      "claimed": "897bbe7d1cee3ad73e2199a65ce46e1be9c82b948c319440e74b1d7454e50cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\authoring\\visceral.vibe",
+      "bytes": 55569,
+      "sha256": "fe2086bffebd277ec7148e476bb615464df144183236f5d57042983741f482e5",
+      "claimed": "fe2086bffebd277ec7148e476bb615464df144183236f5d57042983741f482e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\geometry\\native-crossing-screen.json",
+      "bytes": 804913,
+      "sha256": "59b4b7aa03024ec3d3607f7b834672c858b40aa7fbe191806081dca5240befa2",
+      "claimed": "59b4b7aa03024ec3d3607f7b834672c858b40aa7fbe191806081dca5240befa2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\preview\\front-view-assumed.png",
+      "bytes": 371240,
+      "sha256": "40e46f923baf9cb42aee10ae053ff7142e45ba4f2a3ca302ea9ad61ceae48670",
+      "claimed": "40e46f923baf9cb42aee10ae053ff7142e45ba4f2a3ca302ea9ad61ceae48670"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\preview\\review-receipt.json",
+      "bytes": 3844,
+      "sha256": "f555fd92cf9866c78fcfddf85444cbbf1b0eb6b953f037fd490065619c364334",
+      "claimed": "f555fd92cf9866c78fcfddf85444cbbf1b0eb6b953f037fd490065619c364334"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\preview\\side-view-assumed.png",
+      "bytes": 266883,
+      "sha256": "868f53e9a552a5ec19a8d6aade74f62237795250e313e16d8f82cfddaa48e63c",
+      "claimed": "868f53e9a552a5ec19a8d6aade74f62237795250e313e16d8f82cfddaa48e63c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\preview\\three-quarter-view-assumed.png",
+      "bytes": 437157,
+      "sha256": "909ed2f39f87481e9f7f37e4e3508dd7c6fa5a3b98992f2efacfa0de33965586",
+      "claimed": "909ed2f39f87481e9f7f37e4e3508dd7c6fa5a3b98992f2efacfa0de33965586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\abdomen.10d",
+      "bytes": 1769920,
+      "sha256": "3dda7f0699d150064f7cfec5b9b248e2d736bebcc7168e555984405967300cfd",
+      "claimed": "3dda7f0699d150064f7cfec5b9b248e2d736bebcc7168e555984405967300cfd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\abdomen.sdfb",
+      "bytes": 332992,
+      "sha256": "a168216ab13bc4fdaf1afc08e6b720a96c2fd12a7449686e9f839aff6fb0158d",
+      "claimed": "a168216ab13bc4fdaf1afc08e6b720a96c2fd12a7449686e9f839aff6fb0158d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\cranial.10d",
+      "bytes": 280320,
+      "sha256": "5cae05de8f411a2c1ddb27e282505e2a4ae4fcc9d5428c1a5ec8c74f5d9402cb",
+      "claimed": "5cae05de8f411a2c1ddb27e282505e2a4ae4fcc9d5428c1a5ec8c74f5d9402cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\cranial.sdfb",
+      "bytes": 238528,
+      "sha256": "46b1c876601e0b853ff1d69f9150ec86f96642f9604177d00e5d599d944af172",
+      "claimed": "46b1c876601e0b853ff1d69f9150ec86f96642f9604177d00e5d599d944af172"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\head.10d",
+      "bytes": 1749184,
+      "sha256": "588868bd03cc35dd1874357cdabe6b4580ebe38885c6c974da636c3b5c4ab59c",
+      "claimed": "588868bd03cc35dd1874357cdabe6b4580ebe38885c6c974da636c3b5c4ab59c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\head.sdfb",
+      "bytes": 312256,
+      "sha256": "56646b024b16d08b3c7d0161082708b13e879f2967172fe311ec8970b03c2f0f",
+      "claimed": "56646b024b16d08b3c7d0161082708b13e879f2967172fe311ec8970b03c2f0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\sagittal.10d",
+      "bytes": 1749632,
+      "sha256": "a71ab55c3d7c958f24c1e82d74debc3f4697ee5f129524afd076a2eb014392f9",
+      "claimed": "a71ab55c3d7c958f24c1e82d74debc3f4697ee5f129524afd076a2eb014392f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\sagittal.sdfb",
+      "bytes": 322624,
+      "sha256": "c60f614e80bf2befec0903aadaef6b83dd24b8f406b730932d945c49b284784d",
+      "claimed": "c60f614e80bf2befec0903aadaef6b83dd24b8f406b730932d945c49b284784d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\thoracic.10d",
+      "bytes": 273408,
+      "sha256": "87cb8a2363fe78aa7da145863c8bcec078cb73e5aaf5a50d4cde6e9a1e2e1198",
+      "claimed": "87cb8a2363fe78aa7da145863c8bcec078cb73e5aaf5a50d4cde6e9a1e2e1198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\thoracic.sdfb",
+      "bytes": 231616,
+      "sha256": "c81b18e3ebb524a3241422ad59cac87e90b63874d337a20fb9630262e5cdb226",
+      "claimed": "c81b18e3ebb524a3241422ad59cac87e90b63874d337a20fb9630262e5cdb226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\thorax.10d",
+      "bytes": 1774528,
+      "sha256": "72ec1c13dce0b7a19cab70a6091ce9f2dd62be8a889edfcf990a5e7e21fa0e1c",
+      "claimed": "72ec1c13dce0b7a19cab70a6091ce9f2dd62be8a889edfcf990a5e7e21fa0e1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\thorax.sdfb",
+      "bytes": 337600,
+      "sha256": "0f7c52120f18efbb85d15dbd4b1a3751a28070839cd5ec1fbe3419b21be28e31",
+      "claimed": "0f7c52120f18efbb85d15dbd4b1a3751a28070839cd5ec1fbe3419b21be28e31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\visceral.10d",
+      "bytes": 250368,
+      "sha256": "93510a49c047555f1cdde47f8e6ee06ba21281ad7fa2768c09c772b398a84c11",
+      "claimed": "93510a49c047555f1cdde47f8e6ee06ba21281ad7fa2768c09c772b398a84c11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\registered-sources\\visceral.sdfb",
+      "bytes": 208576,
+      "sha256": "96a7d6316c54b4c773493a9bfe51aad086d04283c7b63e7ddbbb80593e5a5124",
+      "claimed": "96a7d6316c54b4c773493a9bfe51aad086d04283c7b63e7ddbbb80593e5a5124"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\axial-five-stage-abdominal-reference-series.json",
+      "bytes": 1016,
+      "sha256": "f14993bf393d970bc81ed7486cd5e92c6e7bd79bded242f26906e03c9ace88a9",
+      "claimed": "f14993bf393d970bc81ed7486cd5e92c6e7bd79bded242f26906e03c9ace88a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\axial-five-stage-head-circumference-series.json",
+      "bytes": 1369,
+      "sha256": "6910cf36d7c210c9dc144da20e136de84ba16b5bb9688366df7dacf449368c16",
+      "claimed": "6910cf36d7c210c9dc144da20e136de84ba16b5bb9688366df7dacf449368c16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\axial-thoracic-versus-abdominal-circumference-series.json",
+      "bytes": 1365,
+      "sha256": "f8a957012811edf105c7f7383a4d40513e71b58f60211d0dba1cc5b87d1d5b55",
+      "claimed": "f8a957012811edf105c7f7383a4d40513e71b58f60211d0dba1cc5b87d1d5b55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\coronal-craniosomatic-proportion-continuum.json",
+      "bytes": 1368,
+      "sha256": "7c8ec653d4763b457319516fb79e382e0afe9d5e587a2b080afbaaaf5f6d2033",
+      "claimed": "7c8ec653d4763b457319516fb79e382e0afe9d5e587a2b080afbaaaf5f6d2033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\ga22-left-cardiac-ventricular-blood-pool-axial.json",
+      "bytes": 1393,
+      "sha256": "07b988f1d9ebc24b5fcb871a781767c7356460168c4ff64ae459b5e8e210c2bf",
+      "claimed": "07b988f1d9ebc24b5fcb871a781767c7356460168c4ff64ae459b5e8e210c2bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\ga22-right-lateral-cerebral-ventricle-axial.json",
+      "bytes": 1388,
+      "sha256": "88a3b963233770d5cd485124f6201bffddaf597588464b05c71ef224daf51cb6",
+      "claimed": "88a3b963233770d5cd485124f6201bffddaf597588464b05c71ef224daf51cb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\ga22-urinary-bladder-fluid-axial.json",
+      "bytes": 1405,
+      "sha256": "263dc841bc1a0082b591ce8c6ddf3db746968136a013b178c9b888a3bb935900",
+      "claimed": "263dc841bc1a0082b591ce8c6ddf3db746968136a013b178c9b888a3bb935900"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\sections\\midsagittal-five-stage-allometric-growth-series.json",
+      "bytes": 1364,
+      "sha256": "a8244617229612750de9dda07d39d126da47f8c6b1dec8a98644ddc210c0110b",
+      "claimed": "a8244617229612750de9dda07d39d126da47f8c6b1dec8a98644ddc210c0110b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\authorship.n3",
+      "bytes": 930,
+      "sha256": "da5090a237665e1f867b657286bfd70f50d9bc45799712c8dd7b07b9d0267a33",
+      "claimed": "da5090a237665e1f867b657286bfd70f50d9bc45799712c8dd7b07b9d0267a33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\continuous-allometric-channels.json",
+      "bytes": 41271,
+      "sha256": "8a7dc4321a8e11831ce1331f754ccf768ba93e1d7044ec068d8242a2d6203dd3",
+      "claimed": "8a7dc4321a8e11831ce1331f754ccf768ba93e1d7044ec068d8242a2d6203dd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\cut-proof.json",
+      "bytes": 69368,
+      "sha256": "31e7094efbe573931fbed4a7e313dcdcf767f7909f4054b10061f06f2d2a7cc1",
+      "claimed": "31e7094efbe573931fbed4a7e313dcdcf767f7909f4054b10061f06f2d2a7cc1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 146690,
+      "sha256": "aeea799fe47c39e87ef5c501f25af772ccaab43602d0ef61d7ee84d282bc2fd5",
+      "claimed": "aeea799fe47c39e87ef5c501f25af772ccaab43602d0ef61d7ee84d282bc2fd5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 1153,
+      "sha256": "d43bfa57d4c0e7965f312225bc1d77f9802d4afdc04f7ea03ace41d0d0c2f5d2",
+      "claimed": "d43bfa57d4c0e7965f312225bc1d77f9802d4afdc04f7ea03ace41d0d0c2f5d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 373,
+      "sha256": "ca9e7e39714f6fe0f4dc70d00c24a030bcb89f35e4981aa2f2a6c78ef57fd609",
+      "claimed": "ca9e7e39714f6fe0f4dc70d00c24a030bcb89f35e4981aa2f2a6c78ef57fd609"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\geometry-review.json",
+      "bytes": 4100,
+      "sha256": "ac739f80405f623a7aee672a45c0141ff2f370da21f045df3cb2d8d28e82d396",
+      "claimed": "ac739f80405f623a7aee672a45c0141ff2f370da21f045df3cb2d8d28e82d396"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\manifest.q42.yaml",
+      "bytes": 1137,
+      "sha256": "78234b8130315205a062caa1d9fa6cf3f3cc5548dcf6fb7005d686343e25c129",
+      "claimed": "78234b8130315205a062caa1d9fa6cf3f3cc5548dcf6fb7005d686343e25c129"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\native-shapemap-controls.json",
+      "bytes": 3815,
+      "sha256": "588a7fa90fe4008688dc26c3b59f6e391495c835c5e85f2f52f99f01331dfef1",
+      "claimed": "588a7fa90fe4008688dc26c3b59f6e391495c835c5e85f2f52f99f01331dfef1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 314,
+      "sha256": "2e69dc96cd832cc4864f1798980872ad78ba1f7c91e4f0e749821db5dd8a97c6",
+      "claimed": "2e69dc96cd832cc4864f1798980872ad78ba1f7c91e4f0e749821db5dd8a97c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\physical-allometry.json",
+      "bytes": 353093,
+      "sha256": "76e4b98c54ebfdccdcf38b11b23943d422d4c2fdfca579ce24560316b19cdd81",
+      "claimed": "76e4b98c54ebfdccdcf38b11b23943d422d4c2fdfca579ce24560316b19cdd81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\ratio-predicate-map.json",
+      "bytes": 7976,
+      "sha256": "4c8455f2681951931a29088fb259e399188c52d3680e5c80a4402778627e269d",
+      "claimed": "4c8455f2681951931a29088fb259e399188c52d3680e5c80a4402778627e269d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\retained-wave81-regional.json",
+      "bytes": 9490,
+      "sha256": "b0afe49f647883831e4d5424adc6f8ee4a1babfeb206d48bb9d027d02945a171",
+      "claimed": "b0afe49f647883831e4d5424adc6f8ee4a1babfeb206d48bb9d027d02945a171"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\semantic-readback.json",
+      "bytes": 12695,
+      "sha256": "b152bcbc21e7d85dca726e7017e458e9292cc72024a0830f27477e43466b7787",
+      "claimed": "b152bcbc21e7d85dca726e7017e458e9292cc72024a0830f27477e43466b7787"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\semantics\\species.md",
+      "bytes": 792,
+      "sha256": "c21ecc0ba9948275f6950835399a920f3526728abc027033e4d0ebbc52d10511",
+      "claimed": "c21ecc0ba9948275f6950835399a920f3526728abc027033e4d0ebbc52d10511"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "0b60ead1fe785643a8100e42fafc25cc544b5b08a49f0810ee0a0539cb2d470b",
+      "claimed": "0b60ead1fe785643a8100e42fafc25cc544b5b08a49f0810ee0a0539cb2d470b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "402da74c0946537d5d1be8355cdd12b4d448baaf0264aba9c2bd4ab5fa295977",
+      "claimed": "402da74c0946537d5d1be8355cdd12b4d448baaf0264aba9c2bd4ab5fa295977"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "d1827e9179a229f90e45a5d8013e2ed2b7d3f67513c171bd2d880ac8274f34f3",
+      "claimed": "d1827e9179a229f90e45a5d8013e2ed2b7d3f67513c171bd2d880ac8274f34f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "c56de2c6cfebb3b4aef3f25333162736c5b35ac907e9ced7aa911fc30fc0c8cc",
+      "claimed": "c56de2c6cfebb3b4aef3f25333162736c5b35ac907e9ced7aa911fc30fc0c8cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "9a46e1e77d2d9395bb213aba54d4a2c6c54b740b77a4b85c123db56d4ec190b5",
+      "claimed": "9a46e1e77d2d9395bb213aba54d4a2c6c54b740b77a4b85c123db56d4ec190b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "30bc2e9c2b4f86ad7212df7725a6721c82504f48e0f8c06b7fece97f030fa69a",
+      "claimed": "30bc2e9c2b4f86ad7212df7725a6721c82504f48e0f8c06b7fece97f030fa69a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "f335591cb0103b57c8733b8dcb51800864424d9b47224ad78e60fd6f46214b58",
+      "claimed": "f335591cb0103b57c8733b8dcb51800864424d9b47224ad78e60fd6f46214b58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "2ac986c4998b9b2d6dfb57f426228f49c6621ba505701012b8184626f06d3132",
+      "claimed": "2ac986c4998b9b2d6dfb57f426228f49c6621ba505701012b8184626f06d3132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "fe04434c1f2c80cac12dae54551bd3b66a8b7e09361d16e45aa3672f6b7dbf21",
+      "claimed": "fe04434c1f2c80cac12dae54551bd3b66a8b7e09361d16e45aa3672f6b7dbf21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "8c5e76ccf3d6030863dab0a32b67905bbf0221ddb71272891cc73263d66c9081",
+      "claimed": "8c5e76ccf3d6030863dab0a32b67905bbf0221ddb71272891cc73263d66c9081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "ca04b4ea91d368860553a6122b387b5501a4e1ecb63faf8522eb990b2523142f",
+      "claimed": "ca04b4ea91d368860553a6122b387b5501a4e1ecb63faf8522eb990b2523142f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "8ca989d5107577649b3f31c2b1d3c15992aeeb3b6d30b427e58f1a9b73ea1d7e",
+      "claimed": "8ca989d5107577649b3f31c2b1d3c15992aeeb3b6d30b427e58f1a9b73ea1d7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "e727018854bdd2a82a50636e81340a7f7dc4585da90c5d12ae1a5c117bf56fd8",
+      "claimed": "e727018854bdd2a82a50636e81340a7f7dc4585da90c5d12ae1a5c117bf56fd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "ea183a27af601b06285711ac708fb734e741ddb8374adbe9382328def074f935",
+      "claimed": "ea183a27af601b06285711ac708fb734e741ddb8374adbe9382328def074f935"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "0d09f77f80a1f326ef8afa6e12ae1d7216827391455dab0c6ab5e20a12b16538",
+      "claimed": "0d09f77f80a1f326ef8afa6e12ae1d7216827391455dab0c6ab5e20a12b16538"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "3fa8cd0416df9fa10e57f14ed9513d6f8107ccfc2e24a8191f6c4faf2e6a4052",
+      "claimed": "3fa8cd0416df9fa10e57f14ed9513d6f8107ccfc2e24a8191f6c4faf2e6a4052"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "8e377e47406394fa5c200243bf7f7896ccd190dceae0e9739c24e1f98c4c86cc",
+      "claimed": "8e377e47406394fa5c200243bf7f7896ccd190dceae0e9739c24e1f98c4c86cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "33e4a8fafc913722cfaa0d0d0b82e6ede66e71393be1360556eda33ba44522ef",
+      "claimed": "33e4a8fafc913722cfaa0d0d0b82e6ede66e71393be1360556eda33ba44522ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "c00e427d2a2dd538f3dc315dd7f2546127e2ed5966ae9a2fd36df1127e045df4",
+      "claimed": "c00e427d2a2dd538f3dc315dd7f2546127e2ed5966ae9a2fd36df1127e045df4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\circumferences\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "aa7560e6857aa83c66e506e234ba933dc5a2564bdfbbce5df4111244d983a57c",
+      "claimed": "aa7560e6857aa83c66e506e234ba933dc5a2564bdfbbce5df4111244d983a57c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "ed346cb9b3d2eb4a7b3935bad02f0a6efa97b9bddd854991ebf7b90f5ab9d096",
+      "claimed": "ed346cb9b3d2eb4a7b3935bad02f0a6efa97b9bddd854991ebf7b90f5ab9d096"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "bf351768d16a8fe7c2a480fc1ef08ce8282d290bc055f13d30877f076da8384a",
+      "claimed": "bf351768d16a8fe7c2a480fc1ef08ce8282d290bc055f13d30877f076da8384a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "d6fe2ef83dd98712fbf454fc945024dd334bf2c20992d60f8670f99f0e16246b",
+      "claimed": "d6fe2ef83dd98712fbf454fc945024dd334bf2c20992d60f8670f99f0e16246b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "c9ce0636da41084169afcdf8fd6a5f39b0ab83de5211eff427f1e8517698f9e4",
+      "claimed": "c9ce0636da41084169afcdf8fd6a5f39b0ab83de5211eff427f1e8517698f9e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "51b0c6300f5b41de6a02c401a6bec02a2db67f329fd6b3f5e8b9d14b6637673a",
+      "claimed": "51b0c6300f5b41de6a02c401a6bec02a2db67f329fd6b3f5e8b9d14b6637673a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "1aab3b1a5cf5c4a27fb306ac6b7c32e7ef0ccdfedbdbb613ebc5f99bdcb9c3a9",
+      "claimed": "1aab3b1a5cf5c4a27fb306ac6b7c32e7ef0ccdfedbdbb613ebc5f99bdcb9c3a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "c02ebe296e571545e109b4ceb06830d6b43bf723386425c03aec84ba6d154eb3",
+      "claimed": "c02ebe296e571545e109b4ceb06830d6b43bf723386425c03aec84ba6d154eb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "c7e59a93632581d668f931e5f1515e17b8c1deda1d7d4eb8bc2e2f340909b488",
+      "claimed": "c7e59a93632581d668f931e5f1515e17b8c1deda1d7d4eb8bc2e2f340909b488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "90dffe64f14df89780b53286bf9201ec94896d861addbe493bb806263c0f7e2d",
+      "claimed": "90dffe64f14df89780b53286bf9201ec94896d861addbe493bb806263c0f7e2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "399b7f720742822bf886266876d3d0ac4dd217f14bf59fca6d43124b24cbe20c",
+      "claimed": "399b7f720742822bf886266876d3d0ac4dd217f14bf59fca6d43124b24cbe20c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "18b0b3112c6b5e64d2cc34d0c5f277e78b8b81d4f992d99cba9423d149449246",
+      "claimed": "18b0b3112c6b5e64d2cc34d0c5f277e78b8b81d4f992d99cba9423d149449246"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "17dfd69b9b610a05817d1cb10e2e41858d2b85f26562bdbc0f0e2a220d010b22",
+      "claimed": "17dfd69b9b610a05817d1cb10e2e41858d2b85f26562bdbc0f0e2a220d010b22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "bcb44a24f23225582c85d24d86d295e352b312e033cce425e4871d129423c843",
+      "claimed": "bcb44a24f23225582c85d24d86d295e352b312e033cce425e4871d129423c843"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "79f01e4e913c499c40b79cae3892c76661716a069e564eb2c0be079309e46f7a",
+      "claimed": "79f01e4e913c499c40b79cae3892c76661716a069e564eb2c0be079309e46f7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "2fbbf9170b82d676c920458a963d55601b6dc6f0fc400794cbfa43ab49052666",
+      "claimed": "2fbbf9170b82d676c920458a963d55601b6dc6f0fc400794cbfa43ab49052666"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "d51f171bacd82aecab670c8eee31c5141e468c9be34b1a6a3f017eae28c59d4c",
+      "claimed": "d51f171bacd82aecab670c8eee31c5141e468c9be34b1a6a3f017eae28c59d4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "ac37612f67062d7216ba22b69d397783f9a8b3048f7220cfaa46011fa5fedddd",
+      "claimed": "ac37612f67062d7216ba22b69d397783f9a8b3048f7220cfaa46011fa5fedddd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "de9f08f7c6ac5ce4dcd5d72a33e7cfe2c6960a98ed55a427236e71d6a1c40bf0",
+      "claimed": "de9f08f7c6ac5ce4dcd5d72a33e7cfe2c6960a98ed55a427236e71d6a1c40bf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "48ef960ddb5c0e558a8680a66e11f9cf2dbe2b71351f9728141dbb38b5c6bd7b",
+      "claimed": "48ef960ddb5c0e558a8680a66e11f9cf2dbe2b71351f9728141dbb38b5c6bd7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\longitudinal\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "386197617202128bb8565691d22d3005f8814ae5e434f4bae54933bfaf8d6d08",
+      "claimed": "386197617202128bb8565691d22d3005f8814ae5e434f4bae54933bfaf8d6d08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "4386108ea6cbf04c53693c1fd2d4ed71f139145aa5277f430ebf098bcf305e6f",
+      "claimed": "4386108ea6cbf04c53693c1fd2d4ed71f139145aa5277f430ebf098bcf305e6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "bccdf0abb1dc85a1537c08d2d6026f5c94454ef7aa698c266bc916a2ec2b0226",
+      "claimed": "bccdf0abb1dc85a1537c08d2d6026f5c94454ef7aa698c266bc916a2ec2b0226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "2256c8e0436aa1e84ec5478b29feba1d5069ca8ce1917d13a97b41563f25b0c0",
+      "claimed": "2256c8e0436aa1e84ec5478b29feba1d5069ca8ce1917d13a97b41563f25b0c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "b5dd01badfa068400e8d624d603fa42a891bdbd77c223a1916082620e9957932",
+      "claimed": "b5dd01badfa068400e8d624d603fa42a891bdbd77c223a1916082620e9957932"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "c874c0104bad71856f4833b02604d12a3f76c01c7a727ce4c46cd6a41534c831",
+      "claimed": "c874c0104bad71856f4833b02604d12a3f76c01c7a727ce4c46cd6a41534c831"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "3c8fdfa7e0cdf0f26662f2227ec3762494e5d69f470573396662597fa2bf5ec7",
+      "claimed": "3c8fdfa7e0cdf0f26662f2227ec3762494e5d69f470573396662597fa2bf5ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "8771f3f5be2477e1a19d0ce0e4b35bf3c79a60c6e0e91dce9905b04d510998b4",
+      "claimed": "8771f3f5be2477e1a19d0ce0e4b35bf3c79a60c6e0e91dce9905b04d510998b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "0cae057c709dd0c0d276e7518a17a8560b689ff367b568774dbbf975d561e213",
+      "claimed": "0cae057c709dd0c0d276e7518a17a8560b689ff367b568774dbbf975d561e213"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "54e53cfcaff5e5e5c21eeb256fadbca6ac736016280a41fc58c3de78a9705a3b",
+      "claimed": "54e53cfcaff5e5e5c21eeb256fadbca6ac736016280a41fc58c3de78a9705a3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "76a556e0860c22bec8cdefc8c27092c682f9e283497bb3b575350772ae4fbcd3",
+      "claimed": "76a556e0860c22bec8cdefc8c27092c682f9e283497bb3b575350772ae4fbcd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "e6ba6d40dad2ad3c8bcdf2fa9e4d9fd6d945fb9896cd7f3ce0f5cc5ccc5075ba",
+      "claimed": "e6ba6d40dad2ad3c8bcdf2fa9e4d9fd6d945fb9896cd7f3ce0f5cc5ccc5075ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "4d416bcd2ecc61f461bedd0258d54f2cfc4f89d432e2eec881ba0ec11efd2028",
+      "claimed": "4d416bcd2ecc61f461bedd0258d54f2cfc4f89d432e2eec881ba0ec11efd2028"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "8e36c78380ba95d1b62e07edf4559f148e5d6301ca581d3a7d7a409ff7e7e7c3",
+      "claimed": "8e36c78380ba95d1b62e07edf4559f148e5d6301ca581d3a7d7a409ff7e7e7c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "b9774847e129d097c490bd026be5f6194ba14ad145f05d8dee7671397a1b827b",
+      "claimed": "b9774847e129d097c490bd026be5f6194ba14ad145f05d8dee7671397a1b827b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "4b12cd792abee7c593dff9d98926032c16bdead138fcc1daea9518416f546eda",
+      "claimed": "4b12cd792abee7c593dff9d98926032c16bdead138fcc1daea9518416f546eda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "5738b8ec496907ddb674cfda285157293870abdf74e50885e8fa5578386ad782",
+      "claimed": "5738b8ec496907ddb674cfda285157293870abdf74e50885e8fa5578386ad782"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "238f846d761878320465bb1ccac66278606ecfb266c514f5aecc537ed9e72312",
+      "claimed": "238f846d761878320465bb1ccac66278606ecfb266c514f5aecc537ed9e72312"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "8cacc29c96ccb6f58761cdbd35cc6e007db35b278e66b5aeba24a249d5ba626e",
+      "claimed": "8cacc29c96ccb6f58761cdbd35cc6e007db35b278e66b5aeba24a249d5ba626e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "de090c6d5ad9c2c08a8a09dde573a11c81d9c55dc4aa52386a07a83f5388e2ca",
+      "claimed": "de090c6d5ad9c2c08a8a09dde573a11c81d9c55dc4aa52386a07a83f5388e2ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\export\\channel-witnesses\\pelvic-landmarks\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "4573b383e522aae9b1d9c93943fcdaaae3cdae38b3fb9b353f7cb8096536c38f",
+      "claimed": "4573b383e522aae9b1d9c93943fcdaaae3cdae38b3fb9b353f7cb8096536c38f"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-abdomen\\source-leaf.hmc",
+      "bytes": 4155209,
+      "sha256": "f0b211093259c463bacba5f83339ecff274bcaaad9808cc5aa2e8c0b8a583351"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-cranial\\source-leaf.hmc",
+      "bytes": 616249,
+      "sha256": "8873c9817fb6ca79156895218cbc8f3a9eb5d6ab8f5da4ca61645500638e3aba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-head\\source-leaf.hmc",
+      "bytes": 4138815,
+      "sha256": "e771838e954a96a78ab292a6b170b7ee9498addeedb3226ddd71bae73bdbbf9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-primary\\source-leaf.hmc",
+      "bytes": 4188238,
+      "sha256": "db02c8797b77b487b464632af9fdc34dad74d0381948a331a72f6d42a41db17e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-sagittal\\source-leaf.hmc",
+      "bytes": 4147015,
+      "sha256": "1fb850c41d04831a03c89ebe2c80356c7982ace147cd2b26c224b3d09d61caa4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-thoracic\\source-leaf.hmc",
+      "bytes": 579404,
+      "sha256": "79f2e567b237fd6c32359f40a2da9b6a95802fe04b6c7b1f4078b6e1689ea118"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-thorax\\source-leaf.hmc",
+      "bytes": 4175701,
+      "sha256": "cece651058be2825cf536c09b12980abd1af7373e3970e8b6cf2b9fe6a342219"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-visceral\\source-leaf.hmc",
+      "bytes": 571191,
+      "sha256": "694c07587360214b4365ee5a04e1989cc1eb9ee3abb17f576b32b96c5bebfc71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-witness\\source-leaf.hmc",
+      "bytes": 3458124,
+      "sha256": "caac6aa883bc909b186bacb2f63e6a49e44adb3e9c7341cf04c678892fab3d8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-cranial\\source-leaf.hmc",
+      "bytes": 616249,
+      "sha256": "8873c9817fb6ca79156895218cbc8f3a9eb5d6ab8f5da4ca61645500638e3aba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-thoracic\\source-leaf.hmc",
+      "bytes": 579404,
+      "sha256": "79f2e567b237fd6c32359f40a2da9b6a95802fe04b6c7b1f4078b6e1689ea118"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-visceral\\source-leaf.hmc",
+      "bytes": 571191,
+      "sha256": "694c07587360214b4365ee5a04e1989cc1eb9ee3abb17f576b32b96c5bebfc71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-witness\\source-leaf.hmc",
+      "bytes": 3458120,
+      "sha256": "8df3414775c852c305538afeb2979e88a5f5b579b353ff85f7b2298f4c138a43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-cranial\\source-leaf.hmc",
+      "bytes": 616249,
+      "sha256": "8873c9817fb6ca79156895218cbc8f3a9eb5d6ab8f5da4ca61645500638e3aba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-thoracic\\source-leaf.hmc",
+      "bytes": 579404,
+      "sha256": "79f2e567b237fd6c32359f40a2da9b6a95802fe04b6c7b1f4078b6e1689ea118"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-visceral\\source-leaf.hmc",
+      "bytes": 562984,
+      "sha256": "f8dcdf072c0f2228ef62ba5e084de9125486046a5a14809aa0ae47406e1f42ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-witness\\source-leaf.hmc",
+      "bytes": 3462220,
+      "sha256": "4c6beaad3ad9c2d5d79c27a0c569f3da3f23430caf65a60d760a94dc5f40ee8c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-f-witness\\source-leaf.hmc",
+      "bytes": 3458119,
+      "sha256": "3c3f42a6b2365e4feab5ca06838ea1a971c7b0e1c85aae762d13cd7a52d33fae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-cranial\\source-leaf.hmc",
+      "bytes": 595768,
+      "sha256": "42b03c39a6ba4e4f51348c994b83c8bb0675e6039064df9ba63fe0444ebd04cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-thoracic\\source-leaf.hmc",
+      "bytes": 579404,
+      "sha256": "79f2e567b237fd6c32359f40a2da9b6a95802fe04b6c7b1f4078b6e1689ea118"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-visceral\\source-leaf.hmc",
+      "bytes": 562984,
+      "sha256": "f8dcdf072c0f2228ef62ba5e084de9125486046a5a14809aa0ae47406e1f42ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-witness\\source-leaf.hmc",
+      "bytes": 3458116,
+      "sha256": "d28ffd2f337604114a2d9dfcf7fbd1d4b74b2e50871be399c7fdc4280e719834"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\source-leaf.hmc",
+      "bytes": 703472,
+      "sha256": "8a253198de68dc2ebf70a25c07b739d63b1e88d604a78b5ce2ecd7b8b677b4fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-cranial\\source-leaf.hmc",
+      "bytes": 595777,
+      "sha256": "46ed15da64cfc91fc2bf0b99d8ba738e082d59b0cd7f1a4e485596d011d37b9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-thoracic\\source-leaf.hmc",
+      "bytes": 579401,
+      "sha256": "3b60f44d14c7ea861b77fbb9b9ced191d6f25383d49155cdc8730d4f29fbb3d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-visceral\\source-leaf.hmc",
+      "bytes": 563003,
+      "sha256": "c74f68276e3d08ec0fc756c9223ca6b28d1f04502b0f1b2891d6f60d5f9c7841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-witness\\source-leaf.hmc",
+      "bytes": 3667018,
+      "sha256": "c41a68562c3b30edfd24e7b84e9431ea2d6a8d06fb15a4c987af9d2959790a01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-abdomen\\source-leaf.hmc",
+      "bytes": 4187980,
+      "sha256": "b2f8c427f23f6cfff49e7591ab6449fd64025ed0451dd76e31b12c8d654d2e31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-cranial\\source-leaf.hmc",
+      "bytes": 595777,
+      "sha256": "46ed15da64cfc91fc2bf0b99d8ba738e082d59b0cd7f1a4e485596d011d37b9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-head\\source-leaf.hmc",
+      "bytes": 4175679,
+      "sha256": "7a242e81f0040b04260d3e4748051bc9ec043265acff369310631b43b6745ccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-primary\\source-leaf.hmc",
+      "bytes": 4216909,
+      "sha256": "583e08c0329850e89b4a105dbb6a8816c466cf002857cbc9cc48e239c7e47178"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-sagittal\\source-leaf.hmc",
+      "bytes": 4134726,
+      "sha256": "7e72c8b7bcd8133289b7e6cf48c6e23cde73f72fb2927282913900b7f9fb3311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-thoracic\\source-leaf.hmc",
+      "bytes": 579401,
+      "sha256": "3b60f44d14c7ea861b77fbb9b9ced191d6f25383d49155cdc8730d4f29fbb3d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-thorax\\source-leaf.hmc",
+      "bytes": 4212559,
+      "sha256": "4a0b72fdc3caa1c68b80b83e040b94278992f6b8761fbf53ae06a156de7d14a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-visceral\\source-leaf.hmc",
+      "bytes": 534320,
+      "sha256": "f8148aaca93c148f3cbcf5f21f6e0c42c480618c915319a3107eac44aaf23650"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-witness\\source-leaf.hmc",
+      "bytes": 3494984,
+      "sha256": "2838591a94712e8d6d1e1fc4b600498d0c9a9d0ea9309cf55d3619d8ecf5fd42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-witness\\export\\full-witness.10d",
+      "bytes": 1435904,
+      "sha256": "5deed0afbb9e6e51d138171965aeb12621066489fb6c20eca0391182b784665b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-visceral\\export\\visceral.10d",
+      "bytes": 250368,
+      "sha256": "93510a49c047555f1cdde47f8e6ee06ba21281ad7fa2768c09c772b398a84c11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-thorax\\export\\thorax.10d",
+      "bytes": 1774528,
+      "sha256": "72ec1c13dce0b7a19cab70a6091ce9f2dd62be8a889edfcf990a5e7e21fa0e1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-thoracic\\export\\thoracic.10d",
+      "bytes": 273408,
+      "sha256": "87cb8a2363fe78aa7da145863c8bcec078cb73e5aaf5a50d4cde6e9a1e2e1198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-sagittal\\export\\sagittal.10d",
+      "bytes": 1749632,
+      "sha256": "a71ab55c3d7c958f24c1e82d74debc3f4697ee5f129524afd076a2eb014392f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-primary\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.10d",
+      "bytes": 1793344,
+      "sha256": "5c3e84901e39d2fdcb17eba644dce939bbe02c7babfc38fe4c1b6d33c04a548a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-head\\export\\head.10d",
+      "bytes": 1749184,
+      "sha256": "588868bd03cc35dd1874357cdabe6b4580ebe38885c6c974da636c3b5c4ab59c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-cranial\\export\\cranial.10d",
+      "bytes": 280320,
+      "sha256": "5cae05de8f411a2c1ddb27e282505e2a4ae4fcc9d5428c1a5ec8c74f5d9402cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-abdomen\\export\\abdomen.10d",
+      "bytes": 1769920,
+      "sha256": "3dda7f0699d150064f7cfec5b9b248e2d736bebcc7168e555984405967300cfd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-witness\\export\\full-witness.10d",
+      "bytes": 1504576,
+      "sha256": "61c8ff9c03922a22f5dae666b047865a2de47200464c2d6110e82244db7b6837"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-visceral\\export\\visceral.10d",
+      "bytes": 264192,
+      "sha256": "f0f365764ae9d8cd8d6a86903e72d964853b6560c153eef5238b43dfb03e6b1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-thoracic\\export\\thoracic.10d",
+      "bytes": 273408,
+      "sha256": "87cb8a2363fe78aa7da145863c8bcec078cb73e5aaf5a50d4cde6e9a1e2e1198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-h-cranial\\export\\cranial.10d",
+      "bytes": 280320,
+      "sha256": "5cae05de8f411a2c1ddb27e282505e2a4ae4fcc9d5428c1a5ec8c74f5d9402cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "0b60ead1fe785643a8100e42fafc25cc544b5b08a49f0810ee0a0539cb2d470b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "402da74c0946537d5d1be8355cdd12b4d448baaf0264aba9c2bd4ab5fa295977"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "d1827e9179a229f90e45a5d8013e2ed2b7d3f67513c171bd2d880ac8274f34f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "c56de2c6cfebb3b4aef3f25333162736c5b35ac907e9ced7aa911fc30fc0c8cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "9a46e1e77d2d9395bb213aba54d4a2c6c54b740b77a4b85c123db56d4ec190b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "30bc2e9c2b4f86ad7212df7725a6721c82504f48e0f8c06b7fece97f030fa69a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "f335591cb0103b57c8733b8dcb51800864424d9b47224ad78e60fd6f46214b58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "2ac986c4998b9b2d6dfb57f426228f49c6621ba505701012b8184626f06d3132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "fe04434c1f2c80cac12dae54551bd3b66a8b7e09361d16e45aa3672f6b7dbf21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "8c5e76ccf3d6030863dab0a32b67905bbf0221ddb71272891cc73263d66c9081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "ca04b4ea91d368860553a6122b387b5501a4e1ecb63faf8522eb990b2523142f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "8ca989d5107577649b3f31c2b1d3c15992aeeb3b6d30b427e58f1a9b73ea1d7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "e727018854bdd2a82a50636e81340a7f7dc4585da90c5d12ae1a5c117bf56fd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "ea183a27af601b06285711ac708fb734e741ddb8374adbe9382328def074f935"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "0d09f77f80a1f326ef8afa6e12ae1d7216827391455dab0c6ab5e20a12b16538"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "3fa8cd0416df9fa10e57f14ed9513d6f8107ccfc2e24a8191f6c4faf2e6a4052"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "8e377e47406394fa5c200243bf7f7896ccd190dceae0e9739c24e1f98c4c86cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "33e4a8fafc913722cfaa0d0d0b82e6ede66e71393be1360556eda33ba44522ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "c00e427d2a2dd538f3dc315dd7f2546127e2ed5966ae9a2fd36df1127e045df4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\circumferences\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "aa7560e6857aa83c66e506e234ba933dc5a2564bdfbbce5df4111244d983a57c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "ed346cb9b3d2eb4a7b3935bad02f0a6efa97b9bddd854991ebf7b90f5ab9d096"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "bf351768d16a8fe7c2a480fc1ef08ce8282d290bc055f13d30877f076da8384a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "d6fe2ef83dd98712fbf454fc945024dd334bf2c20992d60f8670f99f0e16246b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "c9ce0636da41084169afcdf8fd6a5f39b0ab83de5211eff427f1e8517698f9e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "51b0c6300f5b41de6a02c401a6bec02a2db67f329fd6b3f5e8b9d14b6637673a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "1aab3b1a5cf5c4a27fb306ac6b7c32e7ef0ccdfedbdbb613ebc5f99bdcb9c3a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "c02ebe296e571545e109b4ceb06830d6b43bf723386425c03aec84ba6d154eb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "c7e59a93632581d668f931e5f1515e17b8c1deda1d7d4eb8bc2e2f340909b488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "90dffe64f14df89780b53286bf9201ec94896d861addbe493bb806263c0f7e2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "399b7f720742822bf886266876d3d0ac4dd217f14bf59fca6d43124b24cbe20c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "18b0b3112c6b5e64d2cc34d0c5f277e78b8b81d4f992d99cba9423d149449246"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "17dfd69b9b610a05817d1cb10e2e41858d2b85f26562bdbc0f0e2a220d010b22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "bcb44a24f23225582c85d24d86d295e352b312e033cce425e4871d129423c843"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "79f01e4e913c499c40b79cae3892c76661716a069e564eb2c0be079309e46f7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "2fbbf9170b82d676c920458a963d55601b6dc6f0fc400794cbfa43ab49052666"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "d51f171bacd82aecab670c8eee31c5141e468c9be34b1a6a3f017eae28c59d4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "ac37612f67062d7216ba22b69d397783f9a8b3048f7220cfaa46011fa5fedddd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "de9f08f7c6ac5ce4dcd5d72a33e7cfe2c6960a98ed55a427236e71d6a1c40bf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "48ef960ddb5c0e558a8680a66e11f9cf2dbe2b71351f9728141dbb38b5c6bd7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\longitudinal\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "386197617202128bb8565691d22d3005f8814ae5e434f4bae54933bfaf8d6d08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "4386108ea6cbf04c53693c1fd2d4ed71f139145aa5277f430ebf098bcf305e6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "bccdf0abb1dc85a1537c08d2d6026f5c94454ef7aa698c266bc916a2ec2b0226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "2256c8e0436aa1e84ec5478b29feba1d5069ca8ce1917d13a97b41563f25b0c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "b5dd01badfa068400e8d624d603fa42a891bdbd77c223a1916082620e9957932"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "c874c0104bad71856f4833b02604d12a3f76c01c7a727ce4c46cd6a41534c831"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "3c8fdfa7e0cdf0f26662f2227ec3762494e5d69f470573396662597fa2bf5ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "8771f3f5be2477e1a19d0ce0e4b35bf3c79a60c6e0e91dce9905b04d510998b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "0cae057c709dd0c0d276e7518a17a8560b689ff367b568774dbbf975d561e213"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "54e53cfcaff5e5e5c21eeb256fadbca6ac736016280a41fc58c3de78a9705a3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "76a556e0860c22bec8cdefc8c27092c682f9e283497bb3b575350772ae4fbcd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "e6ba6d40dad2ad3c8bcdf2fa9e4d9fd6d945fb9896cd7f3ce0f5cc5ccc5075ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "4d416bcd2ecc61f461bedd0258d54f2cfc4f89d432e2eec881ba0ec11efd2028"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "8e36c78380ba95d1b62e07edf4559f148e5d6301ca581d3a7d7a409ff7e7e7c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "b9774847e129d097c490bd026be5f6194ba14ad145f05d8dee7671397a1b827b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "4b12cd792abee7c593dff9d98926032c16bdead138fcc1daea9518416f546eda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "5738b8ec496907ddb674cfda285157293870abdf74e50885e8fa5578386ad782"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "238f846d761878320465bb1ccac66278606ecfb266c514f5aecc537ed9e72312"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "8cacc29c96ccb6f58761cdbd35cc6e007db35b278e66b5aeba24a249d5ba626e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "de090c6d5ad9c2c08a8a09dde573a11c81d9c55dc4aa52386a07a83f5388e2ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-growth-channels-b\\export\\pelvic-landmarks\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "4573b383e522aae9b1d9c93943fcdaaae3cdae38b3fb9b353f7cb8096536c38f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-witness\\export\\full-witness.10d",
+      "bytes": 1418432,
+      "sha256": "a6620bd828496c49c86aaf5a581d52fc10ec7101c1849d7d06f2395a7205bbb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-visceral\\export\\visceral.10d",
+      "bytes": 264192,
+      "sha256": "b30f9160b54171a4096ed84cc4b8af68f7d4542ffc36add561878ccc674419b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-thoracic\\export\\thoracic.10d",
+      "bytes": 272256,
+      "sha256": "ea33668f2a6b0dd38cd4ba33cbb736ae5245b9d183924a94f33d602dd9a20895"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-g-cranial\\export\\cranial.10d",
+      "bytes": 280320,
+      "sha256": "3bee1cd2343b55f5500c94aa87d0ac7c6796db0b6b1e065bd48d9318721339f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-f-witness\\export\\full-witness.10d",
+      "bytes": 1419008,
+      "sha256": "74542b254d2d4a9c407fddb927c10225592c5d8cc7c4f64414575c6ce1bec373"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-witness\\export\\full-witness.10d",
+      "bytes": 1418688,
+      "sha256": "17fcbc8ce4bd3ac295cd762b468bdd1df811cc57c68950868e801837d3d4d7ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-visceral\\export\\visceral.10d",
+      "bytes": 264192,
+      "sha256": "b30f9160b54171a4096ed84cc4b8af68f7d4542ffc36add561878ccc674419b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-thoracic\\export\\thoracic.10d",
+      "bytes": 272256,
+      "sha256": "ea33668f2a6b0dd38cd4ba33cbb736ae5245b9d183924a94f33d602dd9a20895"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-e-cranial\\export\\cranial.10d",
+      "bytes": 297280,
+      "sha256": "7129a57b36e4a0aee8b7b47793e7326f7c6b1bf35959d8ca92f95bc36cd89644"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-witness\\export\\full-witness.10d",
+      "bytes": 1418688,
+      "sha256": "2d40d6764a7b69ac94061fa44eb82b8e7630ceaf86d5ebcab0e1a00ab38bf378"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-visceral\\export\\visceral.10d",
+      "bytes": 268800,
+      "sha256": "ee285f87393efc0f6aba33c7f45c96f54be07a8ad0e2d229c9175975c2d4b77d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-thoracic\\export\\thoracic.10d",
+      "bytes": 272256,
+      "sha256": "ea33668f2a6b0dd38cd4ba33cbb736ae5245b9d183924a94f33d602dd9a20895"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-d-cranial\\export\\cranial.10d",
+      "bytes": 297280,
+      "sha256": "7129a57b36e4a0aee8b7b47793e7326f7c6b1bf35959d8ca92f95bc36cd89644"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-witness\\export\\full-witness.10d",
+      "bytes": 1419776,
+      "sha256": "1ec37f49934ce759b6814cf71f1d50408adc04032236886acf1f379ef543ea2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-visceral\\export\\visceral.10d",
+      "bytes": 268800,
+      "sha256": "ee285f87393efc0f6aba33c7f45c96f54be07a8ad0e2d229c9175975c2d4b77d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-thorax\\export\\thorax.10d",
+      "bytes": 1758400,
+      "sha256": "a8f1d258b8f935b5c64dbde07600e0235ff9b5ce82589529a4e26ffd7a635e56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-thoracic\\export\\thoracic.10d",
+      "bytes": 272256,
+      "sha256": "ea33668f2a6b0dd38cd4ba33cbb736ae5245b9d183924a94f33d602dd9a20895"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-sagittal\\export\\sagittal.10d",
+      "bytes": 1754368,
+      "sha256": "ff201ca0944965cc1f461b3b1b86ace01bf5360e92b1dc54ac5ea535505f88ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-primary\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.10d",
+      "bytes": 1778368,
+      "sha256": "9a50df9e9c04bf5a064aa137483797d1fbec9569c5ef4ef0bdee6de33fbdd86d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-head\\export\\head.10d",
+      "bytes": 1735360,
+      "sha256": "ef7aad5cb0780e9f0bd15f56635778e8bd2ab19e34891616106e6dbc59f7ed59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-cranial\\export\\cranial.10d",
+      "bytes": 297280,
+      "sha256": "7129a57b36e4a0aee8b7b47793e7326f7c6b1bf35959d8ca92f95bc36cd89644"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-abdomen\\export\\abdomen.10d",
+      "bytes": 1753792,
+      "sha256": "d3e191de81d57fbd25c8d66c80e62f65fe63fef376f3e143620fb2512cf41336"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.10d",
+      "bytes": 1793344,
+      "sha256": "5c3e84901e39d2fdcb17eba644dce939bbe02c7babfc38fe4c1b6d33c04a548a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\abdomen.10d",
+      "bytes": 1769920,
+      "sha256": "3dda7f0699d150064f7cfec5b9b248e2d736bebcc7168e555984405967300cfd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\cranial.10d",
+      "bytes": 280320,
+      "sha256": "5cae05de8f411a2c1ddb27e282505e2a4ae4fcc9d5428c1a5ec8c74f5d9402cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\head.10d",
+      "bytes": 1749184,
+      "sha256": "588868bd03cc35dd1874357cdabe6b4580ebe38885c6c974da636c3b5c4ab59c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\sagittal.10d",
+      "bytes": 1749632,
+      "sha256": "a71ab55c3d7c958f24c1e82d74debc3f4697ee5f129524afd076a2eb014392f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\thoracic.10d",
+      "bytes": 273408,
+      "sha256": "87cb8a2363fe78aa7da145863c8bcec078cb73e5aaf5a50d4cde6e9a1e2e1198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\thorax.10d",
+      "bytes": 1774528,
+      "sha256": "72ec1c13dce0b7a19cab70a6091ce9f2dd62be8a889edfcf990a5e7e21fa0e1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\registered-sources\\visceral.10d",
+      "bytes": 250368,
+      "sha256": "93510a49c047555f1cdde47f8e6ee06ba21281ad7fa2768c09c772b398a84c11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "0b60ead1fe785643a8100e42fafc25cc544b5b08a49f0810ee0a0539cb2d470b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "402da74c0946537d5d1be8355cdd12b4d448baaf0264aba9c2bd4ab5fa295977"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "d1827e9179a229f90e45a5d8013e2ed2b7d3f67513c171bd2d880ac8274f34f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "c56de2c6cfebb3b4aef3f25333162736c5b35ac907e9ced7aa911fc30fc0c8cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "9a46e1e77d2d9395bb213aba54d4a2c6c54b740b77a4b85c123db56d4ec190b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "30bc2e9c2b4f86ad7212df7725a6721c82504f48e0f8c06b7fece97f030fa69a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "f335591cb0103b57c8733b8dcb51800864424d9b47224ad78e60fd6f46214b58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "2ac986c4998b9b2d6dfb57f426228f49c6621ba505701012b8184626f06d3132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "fe04434c1f2c80cac12dae54551bd3b66a8b7e09361d16e45aa3672f6b7dbf21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "8c5e76ccf3d6030863dab0a32b67905bbf0221ddb71272891cc73263d66c9081"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "ca04b4ea91d368860553a6122b387b5501a4e1ecb63faf8522eb990b2523142f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "8ca989d5107577649b3f31c2b1d3c15992aeeb3b6d30b427e58f1a9b73ea1d7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "e727018854bdd2a82a50636e81340a7f7dc4585da90c5d12ae1a5c117bf56fd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "ea183a27af601b06285711ac708fb734e741ddb8374adbe9382328def074f935"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "0d09f77f80a1f326ef8afa6e12ae1d7216827391455dab0c6ab5e20a12b16538"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "3fa8cd0416df9fa10e57f14ed9513d6f8107ccfc2e24a8191f6c4faf2e6a4052"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "8e377e47406394fa5c200243bf7f7896ccd190dceae0e9739c24e1f98c4c86cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "33e4a8fafc913722cfaa0d0d0b82e6ede66e71393be1360556eda33ba44522ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "c00e427d2a2dd538f3dc315dd7f2546127e2ed5966ae9a2fd36df1127e045df4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\circumferences\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "aa7560e6857aa83c66e506e234ba933dc5a2564bdfbbce5df4111244d983a57c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "ed346cb9b3d2eb4a7b3935bad02f0a6efa97b9bddd854991ebf7b90f5ab9d096"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "bf351768d16a8fe7c2a480fc1ef08ce8282d290bc055f13d30877f076da8384a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "d6fe2ef83dd98712fbf454fc945024dd334bf2c20992d60f8670f99f0e16246b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "c9ce0636da41084169afcdf8fd6a5f39b0ab83de5211eff427f1e8517698f9e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "51b0c6300f5b41de6a02c401a6bec02a2db67f329fd6b3f5e8b9d14b6637673a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "1aab3b1a5cf5c4a27fb306ac6b7c32e7ef0ccdfedbdbb613ebc5f99bdcb9c3a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "c02ebe296e571545e109b4ceb06830d6b43bf723386425c03aec84ba6d154eb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "c7e59a93632581d668f931e5f1515e17b8c1deda1d7d4eb8bc2e2f340909b488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "90dffe64f14df89780b53286bf9201ec94896d861addbe493bb806263c0f7e2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "399b7f720742822bf886266876d3d0ac4dd217f14bf59fca6d43124b24cbe20c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "18b0b3112c6b5e64d2cc34d0c5f277e78b8b81d4f992d99cba9423d149449246"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "17dfd69b9b610a05817d1cb10e2e41858d2b85f26562bdbc0f0e2a220d010b22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "bcb44a24f23225582c85d24d86d295e352b312e033cce425e4871d129423c843"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "79f01e4e913c499c40b79cae3892c76661716a069e564eb2c0be079309e46f7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "2fbbf9170b82d676c920458a963d55601b6dc6f0fc400794cbfa43ab49052666"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "d51f171bacd82aecab670c8eee31c5141e468c9be34b1a6a3f017eae28c59d4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "ac37612f67062d7216ba22b69d397783f9a8b3048f7220cfaa46011fa5fedddd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "de9f08f7c6ac5ce4dcd5d72a33e7cfe2c6960a98ed55a427236e71d6a1c40bf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "48ef960ddb5c0e558a8680a66e11f9cf2dbe2b71351f9728141dbb38b5c6bd7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\longitudinal\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "386197617202128bb8565691d22d3005f8814ae5e434f4bae54933bfaf8d6d08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\0-0.10d",
+      "bytes": 5248,
+      "sha256": "4386108ea6cbf04c53693c1fd2d4ed71f139145aa5277f430ebf098bcf305e6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\0-1.10d",
+      "bytes": 5248,
+      "sha256": "bccdf0abb1dc85a1537c08d2d6026f5c94454ef7aa698c266bc916a2ec2b0226"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\0-2.10d",
+      "bytes": 5248,
+      "sha256": "2256c8e0436aa1e84ec5478b29feba1d5069ca8ce1917d13a97b41563f25b0c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\0-3.10d",
+      "bytes": 5248,
+      "sha256": "b5dd01badfa068400e8d624d603fa42a891bdbd77c223a1916082620e9957932"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\0-4.10d",
+      "bytes": 5248,
+      "sha256": "c874c0104bad71856f4833b02604d12a3f76c01c7a727ce4c46cd6a41534c831"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\1-0.10d",
+      "bytes": 5248,
+      "sha256": "3c8fdfa7e0cdf0f26662f2227ec3762494e5d69f470573396662597fa2bf5ec7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\1-1.10d",
+      "bytes": 5248,
+      "sha256": "8771f3f5be2477e1a19d0ce0e4b35bf3c79a60c6e0e91dce9905b04d510998b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\1-2.10d",
+      "bytes": 5248,
+      "sha256": "0cae057c709dd0c0d276e7518a17a8560b689ff367b568774dbbf975d561e213"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\1-3.10d",
+      "bytes": 5248,
+      "sha256": "54e53cfcaff5e5e5c21eeb256fadbca6ac736016280a41fc58c3de78a9705a3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\1-4.10d",
+      "bytes": 5248,
+      "sha256": "76a556e0860c22bec8cdefc8c27092c682f9e283497bb3b575350772ae4fbcd3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\2-0.10d",
+      "bytes": 5248,
+      "sha256": "e6ba6d40dad2ad3c8bcdf2fa9e4d9fd6d945fb9896cd7f3ce0f5cc5ccc5075ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\2-1.10d",
+      "bytes": 5248,
+      "sha256": "4d416bcd2ecc61f461bedd0258d54f2cfc4f89d432e2eec881ba0ec11efd2028"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\2-2.10d",
+      "bytes": 5248,
+      "sha256": "8e36c78380ba95d1b62e07edf4559f148e5d6301ca581d3a7d7a409ff7e7e7c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\2-3.10d",
+      "bytes": 5248,
+      "sha256": "b9774847e129d097c490bd026be5f6194ba14ad145f05d8dee7671397a1b827b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\2-4.10d",
+      "bytes": 5248,
+      "sha256": "4b12cd792abee7c593dff9d98926032c16bdead138fcc1daea9518416f546eda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\3-0.10d",
+      "bytes": 5248,
+      "sha256": "5738b8ec496907ddb674cfda285157293870abdf74e50885e8fa5578386ad782"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\3-1.10d",
+      "bytes": 5248,
+      "sha256": "238f846d761878320465bb1ccac66278606ecfb266c514f5aecc537ed9e72312"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\3-2.10d",
+      "bytes": 5248,
+      "sha256": "8cacc29c96ccb6f58761cdbd35cc6e007db35b278e66b5aeba24a249d5ba626e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\3-3.10d",
+      "bytes": 5248,
+      "sha256": "de090c6d5ad9c2c08a8a09dde573a11c81d9c55dc4aa52386a07a83f5388e2ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\channel-witnesses\\pelvic-landmarks\\3-4.10d",
+      "bytes": 5248,
+      "sha256": "4573b383e522aae9b1d9c93943fcdaaae3cdae38b3fb9b353f7cb8096536c38f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 25422,
+      "sha256": "a774ebb519bb9375958e8631f2b7b88e05a7a254eca8815574d5a2673cbf675b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\human-prenatal-to-perinatal-allometric-cranial-thoracic-abdominopelvic-and-limb-proportion-growth-continuum-cs23-ga14-ga22-ga30-ga40-skl2.q42",
+      "bytes": 25422,
+      "sha256": "da9ddbc91e7168d3717bbee2aab5a11d53515001cddbaf9d07990a1749e90b19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-sagittal\\export\\sections\\midsagittal-five-stage-allometric-growth-series.json",
+      "bytes": 1364,
+      "sha256": "a8244617229612750de9dda07d39d126da47f8c6b1dec8a98644ddc210c0110b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-sagittal\\export\\sections\\midsagittal-five-stage-allometric-growth-series.json",
+      "bytes": 1018,
+      "sha256": "ed613a1ceb91fd66c8b6c24f08c11bc70f5bbd2b611a446e9c37394bbd509625"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\sections\\midsagittal-five-stage-allometric-growth-series.json",
+      "bytes": 1364,
+      "sha256": "a8244617229612750de9dda07d39d126da47f8c6b1dec8a98644ddc210c0110b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-i-primary\\export\\sections\\coronal-craniosomatic-proportion-continuum.json",
+      "bytes": 1368,
+      "sha256": "7c8ec653d4763b457319516fb79e382e0afe9d5e587a2b080afbaaaf5f6d2033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\native-b-primary\\export\\sections\\coronal-craniosomatic-proportion-continuum.json",
+      "bytes": 1368,
+      "sha256": "d87c6cdda009662cbf730fa79dce33d010b866a9b85ae22ab14bd188f5634e55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave83\\dev-growth-allometric-continuum-r2\\canonical\\strict\\export\\sections\\coronal-craniosomatic-proportion-continuum.json",
+      "bytes": 1368,
+      "sha256": "7c8ec653d4763b457319516fb79e382e0afe9d5e587a2b080afbaaaf5f6d2033"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
